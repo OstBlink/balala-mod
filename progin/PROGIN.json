@@ -1,0 +1,14 @@
+{
+	"id": "PROGIN", 
+	"name": "ProGinMod",
+	"display_name": "ProGinMod",
+	"author": ["XTO_Blink"], 
+	"description": "ProGinMod - a mod made for fun to have fun!", 
+	"prefix": "progin", 
+	"main_file": "PROGIN.lua", 
+	"priority": 0, 
+	"badge_colour": "1A162A",
+	"badge_text_colour": "9D81BA",
+	"version": "0.0.1", 
+	"dependencies": ["Steamodded (>=1.0.*~)"]
+}
